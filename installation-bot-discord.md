@@ -1,4 +1,4 @@
-**Installation d’un Bot discord en Python**
+# **Installation d’un Bot discord en Python**
 
 
 **1.Compte discord un développeur**
@@ -21,7 +21,7 @@
 
 
 
-**1.Compte discord un développeur**
+## **1.Compte discord un développeur**
 
 
 Il vous faut dans un premier temps vous munir d’un compte discord . 
@@ -37,7 +37,7 @@ Votre compte est donc maintenant en un développeur !
 
 ***
 
-**2.Paramétrage du Bot et récupération des informations**
+## **2.Paramétrage du Bot et récupération des informations**
 
 Nous arrivons donc maintenant à l’état de paramétrage du Bot:
 L’écran d’accueil de notre application.
@@ -59,7 +59,7 @@ Notre Bot est sur notre serveur ! il ne peut pour l’instant rien … Nous allo
 
 ***
 
-**3.Installation nécessaire**
+## **3.Installation nécessaire**
 
 Pour commencer il faut avoir une version de python supérieure ou égale à la 3.6.
 On crée ensuite un dossier pour les fichiers de notre bot: un fichier main.py ou nous allons coder notre fonction pour notre bot et un fichier token.json qui comprendra le token d'identification de notre bot. !!! attention ne pas communiquer le token.
@@ -71,7 +71,7 @@ Une fois installés nous somme fin prêt pour commencer à créer notre bot !
 
 ***
 
-**4.Premier code de notre Bot**
+## **4.Premier code de notre Bot**
 
 Voici un code qui permet au bot de répondre hello quand un utilisateur marque $hello
 
