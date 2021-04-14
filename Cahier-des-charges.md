@@ -16,14 +16,14 @@ Le bot devra fournir un trace écrite des interactions avec l'élève et décrit
 sur le réseau de petri afin que l'enseignant puisse voir les exercices effectué par l'élève et lui venir en aide.
 La communication avec le Bot devra être simple et nécessiter de message trop complexe.
 
-### fonction attendu
+### fonction attendu : 
 
 * création d'un réseau part un message 
 * choix d'un mode d'utilisation du réseau
 * déroulement transition par transition 
 * affichage du réseau de petri après un suite d'exécution ou après chaque transition
 
-### contraintes
+### contraintes : 
 
 * Bot simple d'utilisation : 
   * message commande simple et claire 
