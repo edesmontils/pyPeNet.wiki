@@ -97,7 +97,7 @@ Voici un code qui permet au bot de répondre hello quand un utilisateur marque $
         if message.content.startswith('Bonjour'):
             await message.channel.send('Bonjour!')
  
-    #récupération du token pour connection au bot
+    #récupération du token pour connexion au bot
     client.run(data['token']) 
  
 
@@ -140,9 +140,9 @@ Création d’un event lors d’un message:
 
 
 
-Connection du client ou Bot (lien effectué par le token):
+Connexion du client ou Bot (lien effectué par le token):
 
-    #récupération du token pour connection au bot
+    #récupération du token pour connexion au bot
     client.run(data['token'])
 
 
