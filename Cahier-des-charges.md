@@ -23,8 +23,15 @@ La communication avec le Bot devra être simple et nécessiter de message trop c
 * déroulement transition par transition 
 * affichage du réseau de petri après un suite d'exécution ou après chaque transition
 
+### contraintes
+
+* Bot simple d'utilisation : 
+  * message commande simple et claire 
+  * Bot documenté (code commenté et existence d'un fonction help qui détaille les commande possible en lien avec notre Bot)
+  * retour du Bot claire et organisé afin de facilité  l'apprentissage  
 
 ## Résultats attendus 
 
 Une Bot capable d'interagir avec les élèves et enseignants afin de travailler sur les réseaux de petri.
 les interactions devront être simple et permettre de réaliser des exercice avec fluidité.
+
