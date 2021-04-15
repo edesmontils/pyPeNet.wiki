@@ -25,10 +25,22 @@ La communication avec le Bot devra être simple et nécessiter de message trop c
 
 ### contraintes : 
 
-* Bot simple d'utilisation : 
+* Un Bot simple d'utilisation : 
   * message commande simple et claire 
   * Bot documenté (code commenté et existence d'un fonction help qui détaille les commande possible en lien avec notre Bot)
   * retour du Bot claire et organisé afin de facilité  l'apprentissage  
+
+* Un Bot utiliser par plusieurs personne en même temps:
+  * suivi individualiser pour chaque élève avec intervention de l'enseignant possible
+  * Pas de coupure de message (attend de la fin d'exécution du programme ou de la question d'un élève avant d'en commencer un autre)
+
+* un Bot d'apprentissage :  
+  * Message délimité et aide a la compréhension avec des message de début et de fin
+  * Possibilité d'explication ou en cas de non compréhension d'envoie d'un message dans un Channel dédier pour l'enseignant
+
+* Un Bot qui fonctionne de façon presque identique sur Slack et Discord : 
+  * Même notation
+  * Commande identique 
 
 ## Résultats attendus 
 
