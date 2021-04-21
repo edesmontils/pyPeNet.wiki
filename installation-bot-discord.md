@@ -28,11 +28,20 @@ Il vous faut dans un premier temps vous munir d’un compte discord .
 Un fois votre compte choisi il faut vous rendre sur discord un développeur portal :
 https://discord.com/developers/applications 
 
-
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/menudev.PNG|alt=octocat]]
 
 Pour commencer il faut cliquer sur new application: 
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/menudevfleche.png|alt=octocat]]
+
 Quand on clique sur le bouton on obtient l’onglet suivant nous permettant de choisir un nom à l’application:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/cr%C3%A9ation.PNG|alt=octocat]]
+
 Un fois le nom choisi on se retrouve sur la page d’accueil de l’application:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/AccueilAP.PNG|alt=octocat]]
+
 Votre compte est donc maintenant en un développeur ! 
 
 ***
@@ -40,21 +49,46 @@ Votre compte est donc maintenant en un développeur !
 ## **2.Paramétrage du Bot et récupération des informations**
 
 Nous arrivons donc maintenant à l’état de paramétrage du Bot:
+
+
 L’écran d’accueil de notre application.
 On peut ici modifier toutes les informations de l’application mais aussi les autorisations et autres paramètres.
 Nous allons aller directement dans la catégorie qui nous intéresse c’est à dire l’onglet bot:
 
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Menubot.PNG|alt=octocat]]
+
 Nous voulons créer un bot donc on clique sur add Bot:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Menubotfleche.png|alt=octocat]]
+
 un panneau de configuration suivant s’ouvre:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Bot.PNG|alt=octocat]]
+
 On peut donc changer son nom, sa photo et récupérer son token (cela nous sera utile par la suite car le token est l’identifiant de notre Bot ).
 
 On se dirige vers l’onglet OAuth2 qui va nous permettre de gérer les autorisations et notamment celle du bot:
 On coche donc la case bote:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Botselect.PNG|alt=octocat]]
+
 Un onglet va s’ouvrir en dessous: ici on coche Administrateur qui offre au Bot toutes les autorisation mais on peut aussi sélectionner les autorisation 1 à 1 selon celle que l'on souhaite
 
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Botpermi.PNG|alt=octocat]]
+
 On retourne plus haut afin de récupérer le lien d’ajout du bot. on le copie et le rentre dans la barre de recherche.
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Botselectfleche.png|alt=octocat]]
+
+
 On obtient alors un menu d’ajout du bot dans le serveur où notre compte a les droits d’ajout du Bot:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/invitation.PNG|alt=octocat]]
+
 On clique sur ajouter et c’est fini le Bot est dans le serveur:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Botsurserveur.PNG|alt=octocat]]
+
 Notre Bot est sur notre serveur ! il ne peut pour l’instant rien … Nous allons donc remédier à cela!
 
 ***
@@ -164,6 +198,9 @@ il devrait s’y afficher :
 Pour fermer le Bot :dans la console effectué 
 
     CTRL C
+
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Bothello.PNG|alt=octocat]]
 
 
 Voilà donc le premier mot de notre Bot!
