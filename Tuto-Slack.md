@@ -33,8 +33,23 @@ Pour créer un application slack il faut se rendre sur slack api :
 https://api.slack.com/
 
 cliquer sur : "your apps"
-puis 
 
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/slackApi.PNG|alt=octocat]]
+
+puis sur "create new app":
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Newapp.PNG|alt=octocat]]
+
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/tokenandinstall.PNG|alt=octocat]]
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/appmenu.PNG|alt=octocat]]
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/addscope.PNG|alt=octocat]]
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/apphome.PNG|alt=octocat]]
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/apptobot.PNG|alt=octocat]]
 ***
 
 
