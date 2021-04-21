@@ -1,1 +1,91 @@
+# Tuto installation BOT sur Slack
+
+### 1. installation préalable
+### 2. création d'une application Slack
+### 3. codage du BOT
+### 4 mise en ligne et interactions
+
+
+***
+
+## 1. installation préalable
+
+Pour réalise le tutoriel qui suit on va avoir besoin de plusieurs bibliothèque et de ngrok.
+
+Pour les bibliothèques:
+
+    pip install slackclient 
+    pip install slackeventsapi
+    pip install flask
+    pip install python-dotenv
+
+Pour ngrok: il faut créer un compte et télécharger la version gratuite: il nous suffira ensuite de récupérer le token lier a notre compte
+
+https://ngrok.com/
+
+
+***
+
+## 2. création d'une application Slack
+
+Pour créer un application slack il faut se rendre sur slack api : 
+
+https://api.slack.com/
+
+cliquer sur : "your apps"
+puis 
+
+***
+
+
+### 3. codage du BOT
+
+    import slack
+    import os
+    from pathlib import Path
+    from dotenv import load_dotenv
+    from flask import Flask, request, Response
+    from slackeventsapi import SlackEventAdapter
+    import string
+    import json
+    env_path=Path('.')/'.env'
+    load_dotenv(dotenv_path=env_path)
+
+    app = Flask(__name__)
+    slack_event_adapter = SlackEventAdapter(os.environ['SigningSecret'], '/slack/events', app)
+
+    client = slack.WebClient(token=os.environ['SLACK_TOKEN'])
+    BOT_ID=client.api_call('auth.test')['user_id']
+    @slack_event_adapter.on('message')
+    def message(payload):
+        event = payload.get('event',{})
+        channel_id= event.get('channel')
+        user_id= event.get('user')
+        text=event.get('text')
+        if BOT_ID != user_id:
+            client.chat_postMessage(channel=channel_id , text=text)
+
+    
+    if __name__ == "__main__":
+        app.run(debug=True,port=3000)
+
+***
+
+
+### 4 mise en ligne et interactions
+
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
 actuellement en test avec le tuto: https://github.com/slackapi/python-slack-sdk/blob/main/tutorial/04-running-the-app.md
