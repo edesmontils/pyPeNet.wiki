@@ -6,6 +6,9 @@ Avec le développent de l'enseignement a distance du à la crise sanitaire de no
 problématique se sont posées.
 Ce projet a pour but de faciliter et d'aider les enseignants notamment en distanciel
 plus particulièrement pour le module ISI de L2 Info.
+le principe du Bot est simple : 
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/PrincipeduBot.PNG||alt=octocat]]
 
 ## Besoins et contraintes liés au projet
 
@@ -22,6 +25,11 @@ La communication avec le Bot devra être simple et nécessiter de message trop c
 * choix d'un mode d'utilisation du réseau
 * déroulement transition par transition 
 * affichage du réseau de petri après un suite d'exécution ou après chaque transition
+
+On peut attendre un fonctionnement proche de l'exemple qui suit:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/Botinteractionex.PNG||alt=octocat]]
+
 
 ### contraintes : 
 
@@ -42,8 +50,8 @@ La communication avec le Bot devra être simple et nécessiter de message trop c
   * Même notation
   * Commande identique 
 
+
 ## Résultats attendus 
 
 Une Bot capable d'interagir avec les élèves et enseignants afin de travailler sur les réseaux de petri.
 les interactions devront être simple et permettre de réaliser des exercice avec fluidité.
-
