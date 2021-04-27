@@ -9,7 +9,7 @@
 	
 **4.Premier code de notre Bot**
 
-
+**5.commande slash**
 
 ***
 
@@ -215,3 +215,42 @@ https://www.docstring.fr/blog/creer-un-bot-discord-avec-python/
 https://realpython.com/how-to-make-a-discord-bot-python/
  
 https://www.freecodecamp.org/news/create-a-discord-bot-with-python/ 
+
+
+***
+
+## **5.commande slash**
+
+Pour implémenter des commandes slash dans le bot discord il suffit de les rentrer directement dans le code
+pour se faire nous avons besoin de la bibliothèque : 
+    
+    pip install discord-py-slash-commandCopy
+
+après cela nous allons réaliser le code suivant:
+
+    import discord
+    from discord.ext import commands
+    from discord_slash import SlashCommand, SlashContext
+    import json
+
+    with open('token.json') as json_data:
+        data = json.load(json_data,)  
+
+    client = discord.Client()
+    slash = SlashCommand(client, sync_commands=True) # Declares slash commands through the client.
+
+    @client.event
+    async def on_ready():
+        print("Ready!")
+
+    guild_ids = [placer id du server ici] # Put your server ID in this array.
+
+    @slash.slash(name="ping", guild_ids=guild_ids)
+    async def _ping(ctx): # Defines a new "context" (ctx) command called "ping."
+        await ctx.send(f"Pong! ({client.latency*1000}ms)")
+
+
+    client.run(data['tokendiscord'])
+
+et voilà si maintenant on lance ce code et qu'on va dans le server la commande est présente avec le raccourcis /
+
