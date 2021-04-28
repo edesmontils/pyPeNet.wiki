@@ -42,7 +42,13 @@ puis sur "create new app":
 
 Après avoir donné le nom de votre application vous devriez arriver sur la page suivante:
 
+
 [[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/apptobot.PNG|alt=octocat]]
+
+avec sur la gauche le menu suivant:
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/appmenu.PNG|alt=octocat]]
+
 
 cliquer sur l'onglet bot
 
@@ -52,11 +58,14 @@ cliquez ensuite sur review scopes to add:
 
 [[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/tokenandinstall.PNG|alt=octocat]]
 
-[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/appmenu.PNG|alt=octocat]]
+
+
+pour que notre Bot puisse interagir avec  nous dans le chat nous allons lui donnée les permission suivante:
+
 
 [[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/addscope.PNG|alt=octocat]]
 
-
+Nous allons maintenant donner à notre bot une souscription a un évènement pour cela nous allons avoir besoin d'une URL de requête valide. on va dont lancer ngrok et récupérer celle ci. On la place ensuite dans la case de requête. on va sélectionner l'évènement de message et le rentrer pour que notre bot puisse y réagir.
 
 ***
 
