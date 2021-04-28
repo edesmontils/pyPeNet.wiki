@@ -65,12 +65,19 @@ pour que notre Bot puisse interagir avec  nous dans le chat nous allons lui donn
 
 [[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/addscope.PNG|alt=octocat]]
 
-Nous allons maintenant donner à notre bot une souscription a un évènement pour cela nous allons avoir besoin d'une URL de requête valide. on va dont lancer ngrok et récupérer celle ci. On la place ensuite dans la case de requête. on va sélectionner l'évènement de message et le rentrer pour que notre bot puisse y réagir.
+Nous allons maintenant donner à notre bot une souscription a un évènement pour cela nous allons avoir besoin d'une URL de requête valide. on va dont lancer ngrok et récupérer celle ci. On la place ensuite dans la case de requête et on y ajoutera /slack/events . on va sélectionner l'évènement de message et le rentrer pour que notre bot puisse y réagir.
+
+[[https://github.com/edesmontils/pyPeNet/blob/Discord/botdiscordtuto/souscriptionevenement.PNG|alt=octocat]]
+
+nous sommes maintenant prêt à coder notre bot!
+
 
 ***
 
 
 ### 3. codage du BOT
+
+voici le code que nous allons utiliser:
 
     import slack
     import os
@@ -100,6 +107,35 @@ Nous allons maintenant donner à notre bot une souscription a un évènement pou
     
     if __name__ == "__main__":
         app.run(debug=True,port=3000)
+
+
+nous allons nous intéresser à la compréhension de certaines parti du code:
+
+
+    slack_event_adapter = SlackEventAdapter(os.environ['SigningSecret'], '/slack/events', app)
+
+ici on doit récupérer la signature secrète de  notre application sur ca page d'accueil et la placer dans un fichier .env  sous le nom de 
+SigningSecret : la signature secrète de votre application
+
+    client = slack.WebClient(token=os.environ['SLACK_TOKEN'])
+
+création de notre client qui va permettre les interactions avec la récupération de son token dans un fichier .env
+
+    @slack_event_adapter.on('message')
+    def message(payload):
+        event = payload.get('event',{})
+        channel_id= event.get('channel')
+        user_id= event.get('user')
+        text=event.get('text')
+        if BOT_ID != user_id:
+            client.chat_postMessage(channel=channel_id , text=text)
+
+création de l'évènement réponse lorsque l'évènement est détecté
+
+    if __name__ == "__main__":
+        app.run(debug=True,port=3000)
+
+lancement de notre bot quand on exécute le fichier. veiller a ce que le port sois le même que pour ngrok.
 
 ***
 
