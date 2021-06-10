@@ -146,4 +146,7 @@ lancement de notre bot quand on exécute le fichier. veiller a ce que le port so
 Pour les slash commandes dans slack il faut paramétrer chaque slash commandes dans l'onglet dédier du Bot 
 ensuite dans le code on utilisera flask et on rentrera les routes des slash commandes suivi de leurs définitions.
 
+tuto vidéo: 
+https://www.youtube.com/watch?v=sEFx0b9y_Xo
+
 ***
